@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Task3 (Advanced Positioning and Float)</title>
+  <link rel="stylesheet" href="./CSS/Task3.css" />
+</head>
+<body>
+
+  <h2>Static vs. Relative Positioning</h2>
+  <div class="box static-box">Static</div>
+  <div class="box relative-box">Relative (offset)</div>
+  <div class="box following-box">Next Static Box</div>
+
+  <article class="article">
+    <h2>Floating an Image</h2>
+    <img 
+      class="float-img" 
+      src="data:image/jpeg;base64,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" 
+      alt="Placeholder image floated to the left" 
+    />
+    <p>
+      Lorem ipsum dolor sit amet consectetur, <br>
+      adipisicing elit. Quam tenetur recusandae architecto necessitatibus quo possimus, totam perferendis, esse tempora, consectetur odio ab aliquid. Velit natus consequuntur ullam asperiores odit voluptate?
+    </p>
+  </article>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <strong>Sidebar</strong>
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#details">Details</a></li>
+        <li><a href="#notes">Notes</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h1>Fluid Content Area</h1>
+      <p>
+        This column automatically adjusts its width as the viewport resizes, while staying clear of the fixed-width sidebar positioned at the left.
+      </p>
+    </main>
+  </div>
+
+  <header class="sticky-header">
+    <strong>Site Header (Sticky)</strong>
+    <nav>
+      <a href="#top">Top</a>
+      <a href="#section">Scroll Area</a>
+    </nav>
+  </header>
+
+  <main class="page-body" id="top">
+    <h1>Scroll Down to Test</h1>
+    <p>
+      The header above uses <code>position: sticky; top: 0;</code>. Scroll down to watch it stay docked at the top of the screen.
+    </p>
+
+    <div class="spacer-block" id="section">
+      <p>Tall content area for scrolling practice.</p>
+    </div>
+  </main>
+
+</body>
+</html>

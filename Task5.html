@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Task5(CSS Transitions and Animations)</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .btn {
+      background-color: #2563eb;
+      color: #ffffff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .btn:hover {
+      background-color: green;
+    }
+    .spinner {
+      width: 100px;
+      height: 100px;
+      border: 4px solid #cbd5e1;
+      border-top-color: blue;
+      border-radius: 50%;
+      animation: rotate 2s linear infinite;
+    }
+
+    @keyframes rotate {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="btn">Click Me</button>
+  <div class="spinner"></div>
+</body>
+</html>

@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* Static vs. Relative Positioning */
+.box {
+  width: 140px;
+  height: 80px;
+  line-height: 80px;
+  text-align: center;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.static-box {
+  position: static;
+  top: 40px;
+  left: 40px;
+  background: #475569;
+}
+
+.relative-box {
+  position: relative;
+  top: 24px;
+  left: 28px;
+  background: #2563eb;
+}
+
+.following-box {
+  position: absolute;
+  background: #0d9488;
+}
+
+/* Floating an Image */
+.article {
+  max-width: 680px;
+  margin: 24px auto;
+}
+
+.float-img {
+  float: left;
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+  margin: 4px 20px 12px 0;
+  border-radius: 6px;
+}
+
+/* Sidebar Layout */
+.layout {
+  position: relative; /* Anchor for absolute sidebar */
+  min-height: 320px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sidebar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 220px;
+  padding: 20px;
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.sidebar li {
+  margin-bottom: 10px;
+}
+
+.sidebar a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.content {
+  margin-left: 220px;
+  padding: 20px 24px;
+  background: #f8fafc;
+  min-height: 320px;
+}
+
+/* Sticky Header & Scroll Area */
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.sticky-header nav a {
+  color: #e2e8f0;
+  margin-left: 18px;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.page-body {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+.spacer-block {
+  height: 1100px;
+  background: linear-gradient(to bottom, #f1f5f9, #e2e8f0);
+  padding: 20px;
+  border-radius: 8px;
+}
