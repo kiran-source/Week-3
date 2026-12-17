@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task2(CSS Box Model)</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+      background-color: white;
+    }
+    .box {
+      width: 150px;
+      height: 100px;
+      background-color: white;
+      padding: 20px;
+      margin: 15px;
+      border-radius: 12px;
+      display: inline-block;
+      vertical-align: top;
+    }
+    .box-1 {
+      border: 4px solid red; 
+      box-sizing: content-box; 
+    }
+    .box-2 {
+      border: 4px solid green; 
+      box-sizing: border-box; 
+    }
+    .box-3 {
+      border: 4px solid purple;
+      border-radius: 50%;
+      box-sizing: border-box;
+    }
+
+    .box-4 {
+      display: inline;
+      border: 4px solid yellow;
+    }
+    .box-5 {
+      display: block;
+      border: 4px solid gold; 
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS Box Model & Layout</h2>
+  <div class="box box-1">
+    <strong>Box 1</strong><br>
+    inline-block + content-box
+  </div>
+  <div class="box box-2">
+    <strong>Box 2</strong><br>
+    inline-block + border-box
+  </div>
+  <div class="box box-3">
+    <strong>Box 3</strong><br>
+    inline-block + radius 50%
+  </div>
+  <div class="box box-4">
+    <strong>Box 4 (inline)</strong> - Ignores width/height & wraps around text
+  </div>
+  <div class="box box-5">
+    <strong>Box 5 (block)</strong><br>
+    Starts on a new line
+  </div>
+</body>
+</html>

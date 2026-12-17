@@ -1,0 +1,39 @@
+/*Element Selector*/
+p{
+    font-weight:bold;
+    font-style: italic;
+}
+/*ID Selector*/
+#Unique {
+    font-size: large;
+    background-color: brown;
+}
+/*Class selectors*/
+li:first-child{
+    background-color:white;
+}
+/*Attribute Selector*/
+a[href*="https"]{
+    color: green;
+}
+/*:Hover*/
+a:hover{
+    color: purple;
+    font-family:'Times New Roman', Times, serif;
+}
+/*First letter*/
+p::first-letter {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2b6cb0;
+  float: left;
+  margin-right: 0.5rem;
+  line-height: 1;
+}
+/*nth-child*/
+li:nth-child(even){
+    background-color: blue;
+}
+h2::before{
+    content: '₹(this is added using ::before)';
+}
